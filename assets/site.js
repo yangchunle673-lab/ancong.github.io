@@ -95,9 +95,7 @@ const pages = {
     <section class="section">
       <h2>Portfolio</h2>
       <ul class="compact-list">
-        <li><a class="project-title" href="#">NJU GPA Assessor</a> An open-source GPA calculator for NJUAI students, supporting scholarship, recommendation, and graduation evaluation scenarios.</li>
-        <li><a class="project-title" href="#">VisionQASystem</a> A multimodal financial document retrieval and visual question answering system.</li>
-        <li><a class="project-title" href="#">Personal Academic Homepage</a> A clean multi-page profile site inspired by academic website layouts.</li>
+        <li><a class="project-title" href="#">Here's my collections, Please have a look.</li>
       </ul>
     </section>`,
   blog: `
